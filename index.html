@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript can change attributes</title>
+</head>
+<body>
+<img id="myImage" src="pic_bulbon.gif" style="width:100px">
+<button onclick="changeImage()">Change Image</button>
+<script>
+function changeImage() {
+  var image = document.getElementById('myImage');
+  if (image.src.indexOf('bulbon') > -1) {
+    image.src = 'pic_bulboff.gif';
+  } else {
+    image.src = 'pic_bulbon.gif';
+  }
+}
+</script>
+</body>
+</html>
